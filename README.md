@@ -1,85 +1,87 @@
-# Hi there, 👋
+# Hi, I'm Abhinav 👋
 
-### Full-Stack Developer (Android & Django)
+### AI Systems & Backend Engineer · Python, PyTorch, FastAPI & Android
 
-Welcome to my corner of the web! I'm a passionate developer with over 4 years of experience building complete, end-to-end solutions. My expertise lies in creating modern, native Android applications with **Jetpack Compose**, backed by robust and scalable backend APIs using **Django**.
-
----
-
-### 🚀 What I Do
-
--   📱 **Android Development:** Building native apps with Kotlin & Jetpack Compose.
--   ⚙️ **Backend Development:** Creating robust APIs with Python & Django.
--   🕸️ **Web Development:** Crafting modern websites with Next.js.
--   🗃️ **Database Management:** Working with MySQL & PostgreSQL.
+I build production data pipelines, LLM/SLM inference infrastructure, and mobile applications. My recent work focuses on **semantic caching, learned model routing, async multi-agent runtimes, and scalable Python backends** backed by controlled evaluations.
 
 ---
 
-### 🛠️ My Tech Stack
+### What I Build
 
-Here's a list of the technologies I work with regularly:
+- **AI & LLM Infrastructure:** PyTorch routing classifiers, dense embedding retrieval/caching, and SLM/LLM cost-latency optimization ([Switchboard](https://github.com/AstronauticalCodes/switchboard)).
+- **Backend & Data Systems:** Production APIs and asynchronous task pipelines with **Python, FastAPI, Django, Celery, Redis, and PostgreSQL**.
+- **Mobile & Client Engineering:** Native Android applications in **Kotlin & Jetpack Compose** and web frontends with **Next.js**.
+
+---
+
+### Featured Project
+
+- **[Switchboard](https://github.com/AstronauticalCodes/switchboard)** — OpenAI-compatible FastAPI gateway combining a dense semantic vector cache (`sentence-transformers`) with a trained PyTorch complexity router (`RouterNet`) to balance SLM and frontier LLM cost, complete with a live dashboard, LangChain integration, and a 120-prompt ablation suite.
+
+---
+
+### Tech Stack
 
 <table>
   <tr>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="48" height="48" alt="Android" />
-      <br><strong>Android</strong>
-    </td>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="48" height="48" alt="Kotlin" />
-      <br><strong>Kotlin</strong>
-    </td>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetpackcompose/jetpackcompose-original.svg" width="48" height="48" alt="Jetpack Compose" />
-      <br><strong>Jetpack Compose</strong>
-    </td>
-     <td align="center" width="180">
-      <br><strong>Room DB</strong>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" />
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="44" height="44" alt="Python" />
       <br><strong>Python</strong>
     </td>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="48" height="48" alt="Django" />
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="44" height="44" alt="PyTorch" />
+      <br><strong>PyTorch</strong>
+    </td>
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="44" height="44" alt="FastAPI" />
+      <br><strong>FastAPI</strong>
+    </td>
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="44" height="44" alt="Django" />
       <br><strong>Django</strong>
-    </td>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="MySQL" />
-      <br><strong>MySQL</strong>
-    </td>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" />
-      <br><strong>PostgreSQL</strong>
     </td>
   </tr>
   <tr>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js" />
-      <br><strong>Next.js</strong>
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="44" height="44" alt="NumPy" />
+      <br><strong>NumPy</strong>
     </td>
-     <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" />
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="44" height="44" alt="Pandas" />
+      <br><strong>Pandas</strong>
+    </td>
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL" />
+      <br><strong>PostgreSQL</strong>
+    </td>
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="44" height="44" alt="Redis" />
+      <br><strong>Redis</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="44" height="44" alt="Docker" />
+      <br><strong>Docker</strong>
+    </td>
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="44" height="44" alt="Kotlin" />
+      <br><strong>Kotlin</strong>
+    </td>
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="44" height="44" alt="Android" />
+      <br><strong>Android</strong>
+    </td>
+    <td align="center" width="160">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="44" height="44" alt="Git" />
       <br><strong>Git</strong>
-    </td>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="48" height="48" alt="Android Studio" />
-      <br><strong>Android Studio</strong>
-    </td>
-    <td align="center" width="180">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" />
-      <br><strong>VS Code</strong>
     </td>
   </tr>
 </table>
 
 ---
 
-### 📫 Let's Connect!
-
-I'm always open to discussing new projects, creative ideas, or opportunities to be part of an ambitious team. Feel free to reach out!
+### Let's Connect
 
 <p align="left">
   <a href="https://twitter.com/AstronauticalAK" target="_blank">
